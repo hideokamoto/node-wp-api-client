@@ -1,7 +1,7 @@
-import type { MapEditContextFields } from './entities';
-import type { HttpClient, WPRequestInit } from './http';
-import { buildQuery, type WPQueryValue } from './query';
-import type { ResolveEntity, WPContext, WPEmbedOption, WPFieldSelector } from './response-types';
+import type { MapEditContextFields } from './entities.js';
+import type { HttpClient, WPRequestInit } from './http.js';
+import { buildQuery, type WPQueryValue } from './query.js';
+import type { ResolveEntity, WPContext, WPEmbedOption, WPFieldSelector } from './response-types.js';
 
 /**
  * Common values for `orderby` while still accepting endpoint-specific ones.
