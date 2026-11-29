@@ -1,17 +1,17 @@
-export { createWPClient, WPApiClient, type WPClientConfig } from './client';
+export { createWPClient, WPApiClient, type WPClientConfig } from './client.js';
 export {
   WPCollection,
   type WPListQuery,
   type WPListResult,
   type WPSingleQuery,
-} from './collection';
-export * from './entities';
-export { WPApiError } from './errors';
-export type { FetchLike, HttpClientOptions, RetryConfig, WPRequestInit } from './http';
-export { buildQuery, type WPQueryValue } from './query';
+} from './collection.js';
+export * from './entities.js';
+export { WPApiError } from './errors.js';
+export type { FetchLike, HttpClientOptions, RetryConfig, WPRequestInit } from './http.js';
+export { buildQuery, type WPQueryValue } from './query.js';
 export type {
   ResolveEntity,
   WPContext,
   WPEmbedOption,
   WPFieldSelector,
-} from './response-types';
+} from './response-types.js';

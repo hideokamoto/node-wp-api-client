@@ -1,4 +1,4 @@
-import { WPApiError } from './errors';
+import { WPApiError } from './errors.js';
 
 /**
  * RequestInit extended with framework-specific options that are passed

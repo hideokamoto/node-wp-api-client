@@ -1,4 +1,4 @@
-import { WPCollection, type WPListQuery, type WPListResult } from './collection';
+import { WPCollection, type WPListQuery, type WPListResult } from './collection.js';
 import type {
   MapEditContextFields,
   WPCategory,
@@ -21,10 +21,10 @@ import type {
   WPUser,
   WPUserEditContext,
   WPUserEmbedContext,
-} from './entities';
-import { type FetchLike, HttpClient, type RetryConfig, type WPRequestInit } from './http';
-import type { WPQueryValue } from './query';
-import type { ResolveEntity } from './response-types';
+} from './entities.js';
+import { type FetchLike, HttpClient, type RetryConfig, type WPRequestInit } from './http.js';
+import type { WPQueryValue } from './query.js';
+import type { ResolveEntity } from './response-types.js';
 
 export type WPClientConfig = {
   /** Site origin (e.g. `https://example.com`) or REST root (e.g. `https://example.com/wp-json`). */
