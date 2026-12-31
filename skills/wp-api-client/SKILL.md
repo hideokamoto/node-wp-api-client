@@ -11,8 +11,8 @@ description: >-
 
 # node-wp-api-client
 
-Type-safe, **GET-only** WordPress REST API client for Node.js 22.12+ and edge
-runtimes (Cloudflare Workers, etc.). It cannot create or update content — for
+Type-safe, **GET-only** WordPress REST API client for Node.js
+`^22.12.0 || ^24.0.0 || >=26.0.0` and edge runtimes (Cloudflare Workers, etc.). It cannot create or update content — for
 writes, use authenticated `fetch` calls or another tool.
 
 ```bash
