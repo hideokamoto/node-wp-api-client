@@ -51,7 +51,7 @@
   "bugs": "https://github.com/hideokamoto/node-wp-api-client/issues",
   "homepage": "https://github.com/hideokamoto/node-wp-api-client#readme",
   "engines": {
-    "node": ">=20.19"
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.16",

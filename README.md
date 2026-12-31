@@ -35,7 +35,7 @@ const { items: cards } = await wp.posts.list({
 npm install node-wp-api-client
 ```
 
-Requires Node.js 20.19+ (or 22.12+). Works on Cloudflare Workers and other
+Requires Node.js `^22.12.0 || ^24.0.0 || >=26.0.0`. Works on Cloudflare Workers and other
 edge runtimes with a native `fetch`.
 
 ## Creating a client
